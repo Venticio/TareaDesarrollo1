@@ -1,0 +1,10 @@
+package D.fixed;
+
+public class ElectricEngine implements Engine {
+
+    @Override
+    public void start() {
+        System.out.println("brrrr, electric engine started.");
+    }
+
+}
